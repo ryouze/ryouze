@@ -44,12 +44,12 @@ Previously, as part of the [PRODIS project](https://prodis-opus19.github.io), I 
 
 Highlights include:
 
-| Name                                                     | Stack                          | Type        | Description                                                                                                                                                                         |
-| -------------------------------------------------------- | ------------------------------ | ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Phoneme-level GPT pipeline                               | Python, PyTorch, NumPy, Pandas | CLI tool    | Pipeline for training a phoneme-level GPT model to predict surprisal in Polish. Custom IPA tokenizer, parallelized formant extraction, and automatic alignment + stress annotation. |
-| [vroom](https://github.com/ryouze/vroom)                 | C++20, SFML3, ImGui            | Game        | 2D racing game with arcade drift physics, procedurally generated tracks, and waypoint-based AI.                                                                                |
-| Bulk automatic speech recognition                        | Python, Whisper, FFmpeg        | CLI tool    | Pipeline for bulk automatic speech recognition (ASR) using OpenAI Whisper. Also performs stereo-to-mono conversion using FFmpeg.                                                    |
-| [aegyo](https://github.com/ryouze/aegyo)                 | C++20, SFML3                   | Desktop app | GUI app for learning Korean Hangul.                                                                                                                                                 |
+| Name                                     | Stack                          | Type    | Description                                                                                                                                                                         |
+| ---------------------------------------- | ------------------------------ | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Phoneme-level GPT pipeline               | Python, PyTorch, NumPy, Pandas | CLI     | Pipeline for training a phoneme-level GPT model to predict surprisal in Polish. Custom IPA tokenizer, parallelized formant extraction, and automatic alignment + stress annotation. |
+| [vroom](https://github.com/ryouze/vroom) | C++20, SFML3, ImGui            | Game    | 2D racing game with arcade drift physics, procedurally generated tracks, and waypoint-based AI.                                                                                     |
+| Bulk automatic speech recognition        | Python, Whisper, FFmpeg        | CLI     | Pipeline for bulk automatic speech recognition (ASR) using OpenAI Whisper. Also performs stereo-to-mono conversion using FFmpeg.                                                    |
+| [aegyo](https://github.com/ryouze/aegyo) | C++20, SFML3                   | Desktop | GUI app for learning Korean Hangul.                                                                                                                                                 |
 
 Full list: [ryouze.net/projects](https://ryouze.net/projects)
 
